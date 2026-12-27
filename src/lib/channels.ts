@@ -109,21 +109,21 @@ export const CHANNELS: Channel[] = [
     card: 'Campaigns and lifecycle sequences that convert.',
     seoTitle: 'SaaS Email Marketing & Lifecycle — Poily',
     seoDescription:
-      'Campaigns and lifecycle email for SaaS that know what plan each user is on. Trigger on real usage and entitlements, not just opens and clicks.',
-    h1: 'Lifecycle email that knows what plan they’re on.',
+      'Campaigns and lifecycle email for SaaS on one customer record with your forms, pages and plans — on your brand, from your own domain.',
+    h1: 'Lifecycle email on the same record as your plans.',
     keyword: 'email',
     intro:
-      'Broadcasts, drip campaigns, and behavior-triggered lifecycle sequences — with deliverability built in, not outsourced.',
+      'Broadcasts and multi-step lifecycle sequences, on your brand, sent from your own authenticated domain — with consent and suppression enforced on every send.',
     standalone:
-      'A visual campaign builder, reusable templates on your brand, segmentation, A/B subject testing, and send-time optimization. Sequences branch on real behavior, and stats are first-class.',
+      'A visual campaign builder, reusable templates on your brand, audience targeting with consent built in, branching sequences, and first-class stats. A/B testing and send-time optimization are on the roadmap.',
     bullets: [
-      'Broadcast campaigns + multi-step lifecycle sequences from one builder.',
-      'Segment by behavior, lifecycle stage, and plan — live queries, not static lists.',
-      'A/B test subject lines and content; send-time optimization per recipient.',
+      'Broadcast campaigns + multi-step lifecycle sequences that branch yes/no.',
+      'On-brand blocks and reusable templates; AI drafts grounded in your brand kit.',
+      'Opens, clicks, bounces — and the leads and form submissions each campaign produced.',
     ],
     replaces: 'Mailchimp · Customer.io · Klaviyo · Braze',
     unified:
-      'The difference: every trigger and segment can see the customer’s plan, entitlements, and product usage — so you can email “Pro trials who hit the API limit yesterday,” not just “opened last week.” And because the click and the resulting subscription live on one record, you see the MRR each campaign actually drove.',
+      'The difference: email lives on the same customer record as your forms, pages and plans. Today that means every campaign shows the leads it produced, not just the clicks. Where it is going: triggers and segments that read each customer’s plan, entitlements and product usage — “Pro trials who hit the API limit yesterday,” not just “opened last week” — and the MRR each campaign drove.',
     related: ['onboarding', 'messaging', 'forms'],
     featureSections: [
       {
@@ -134,22 +134,24 @@ export const CHANNELS: Channel[] = [
       {
         icon: GitBranch,
         title: 'Lifecycle sequences',
-        body: 'Multi-step journeys that branch on real behavior — welcome, onboarding, trial conversion, win-back — not a fixed linear drip.',
+        body: 'Multi-step journeys — welcome, nurture, follow-up — started by a form submission, a new lead or a tag, with delays and yes/no branches on tag, status and source. Branching on opens and clicks is next.',
       },
       {
         icon: Filter,
         title: 'Plan-aware segmentation',
         body: 'Segment by behavior and lifecycle stage — and by plan, entitlement, and product usage. Live queries that update themselves, not static lists you export.',
+        availability: 'roadmap',
       },
       {
         icon: Send,
-        title: 'Deliverability built in',
-        body: 'Authenticated sending (SPF/DKIM), warmup, and reputation monitoring are part of the platform — not a separate service you wire up.',
+        title: 'Authenticated sending, consent enforced',
+        body: 'Send from your own domain (SPF/DKIM) through Poily’s provider or yours. Bounces and complaints feed the suppression list, and every send checks consent. Warmup and reputation monitoring are the roadmap half.',
       },
       {
         icon: FlaskConical,
         title: 'A/B & send-time optimization',
         body: 'Test subject lines and content with real significance, and deliver each message at the time each recipient is most likely to open.',
+        availability: 'roadmap',
       },
       {
         icon: LineChart,
@@ -163,33 +165,33 @@ export const CHANNELS: Channel[] = [
       rows: [
         { label: 'Campaigns & lifecycle sequences', them: true, us: true },
         { label: 'Deliverability & sending infrastructure', them: true, us: true },
-        { label: 'A/B testing & send-time optimization', them: true, us: true },
-        { label: 'Knows each contact’s plan & entitlements', them: false, us: true },
-        { label: 'Triggers on real product usage', them: false, us: true },
-        { label: 'Attributes campaigns to MRR, not just clicks', them: false, us: true },
+        { label: 'A/B testing & send-time optimization', them: true, us: 'roadmap' },
+        { label: 'Knows each contact’s plan & entitlements', them: false, us: 'roadmap' },
+        { label: 'Triggers on real product usage', them: false, us: 'roadmap' },
+        { label: 'Attributes campaigns to MRR, not just clicks', them: false, us: 'roadmap' },
         { label: 'One customer record across every channel', them: false, us: true },
       ],
     },
     faq: [
       {
         q: 'What makes this different from a normal email tool?',
-        a: 'A standalone email tool sees opens and clicks. Poily also sees each contact’s plan, entitlements, and product usage — so you can target “Pro trials who hit the API limit yesterday,” and measure the subscriptions a campaign produced, not just the clicks.',
+        a: 'A standalone email tool sees opens and clicks. Poily keeps email on the same customer record as your forms, pages and plans, so a campaign shows the leads it produced today. Targeting by plan, entitlement and product usage — and measuring the subscriptions a campaign produced — is the roadmap.',
       },
       {
         q: 'Can I migrate from Mailchimp or Customer.io?',
-        a: 'Yes — bring your audiences, templates, and sequences. Because Poily owns the customer record, your segments get richer the moment they land: plan and usage attributes you simply didn’t have before.',
+        a: 'Not with a one-click importer yet. Contacts can be added, and templates rebuilt with the block builder or AI; a direct importer for audiences, templates and sequences is on the roadmap.',
       },
       {
         q: 'Do you handle deliverability and sending?',
-        a: 'Sending infrastructure, authentication (SPF/DKIM), warmup, and reputation monitoring are built in — not a separate deliverability service you have to set up and pay for.',
+        a: 'Sending and authentication (SPF/DKIM) are built in, through Poily’s provider or your own, and bounces and complaints suppress automatically. Warmup and reputation monitoring are on the roadmap.',
       },
       {
         q: 'Can emails trigger on product usage or plan?',
-        a: 'That’s the whole point. Triggers and segments read the same entitlements and event stream as the rest of the platform, so a sequence can fire when someone hits a gate, starts a trial, or crosses a usage threshold.',
+        a: 'Not yet — that is the design intent. Sequences start today on a form submission, a new lead or a tag. Triggers on a gate hit, a trial start or a usage threshold, reading the same entitlements as the rest of Poily, are on the roadmap.',
       },
       {
         q: 'Is there AI for writing emails?',
-        a: 'Yes — draft a sequence from a goal, generate subject-line variants, and optimize send time. It’s grounded in your brand kit and your data, so it sounds like you and targets the right people.',
+        a: 'Yes — AI drafts on-brand emails grounded in your brand kit. Drafting a whole sequence from a goal, subject-line variants and send-time optimization are on the roadmap.',
       },
     ],
   },
