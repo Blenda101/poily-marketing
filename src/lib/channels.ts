@@ -300,7 +300,7 @@ export const CHANNELS: Channel[] = [
     intro:
       'Conversational forms, multi-step surveys, and lead-capture widgets that feel native to your brand.',
     standalone:
-      'Conversational, one-question-at-a-time flows with logic jumps, hidden fields, and embeddable widgets. Submissions are validated and stored, with clear states throughout.',
+      'Conversational, one-question-at-a-time flows or classic forms, with logic jumps, 20+ question types, scored quizzes, and embeddable widgets. Submissions are validated and stored, with clear states throughout.',
     bullets: [
       'Conversational, multi-step forms with conditional logic.',
       'Embed anywhere or host on your domain; native to your brand.',
@@ -308,7 +308,7 @@ export const CHANNELS: Channel[] = [
     ],
     replaces: 'Typeform · Tally · Jotform',
     unified:
-      'The difference: a submission isn’t a row in a spreadsheet — it becomes (or enriches) a real customer, instantly segmentable and ready to trigger a lifecycle sequence or an onboarding flow. The same form engine powers the welcome survey that kicks off onboarding.',
+      'The difference: a submission isn’t a row in a spreadsheet — it becomes (or enriches) a real customer, instantly segmentable and ready to start an email sequence. Campaign and UTM source are captured automatically, so every lead arrives already attributed.',
     related: ['landing-pages', 'email', 'onboarding'],
     featureSections: [
       {
@@ -334,7 +334,18 @@ export const CHANNELS: Channel[] = [
       {
         icon: GitBranch,
         title: 'Plan-aware routing & triggers',
-        body: 'Route, tag, and trigger on answers and the submitter’s plan — a fill can start a trial or fire a sequence.',
+        body: 'Route, tag, and trigger on answers and the submitter’s plan — a fill can start a trial. Today a submission notifies your team and can enroll the lead in an email sequence.',
+        availability: 'roadmap',
+      },
+      {
+        icon: ListChecks,
+        title: 'Quizzes & booking',
+        body: 'Scored quizzes with result tiers, and a booking step that hands the respondent to Calendly or Cal.com — embedded or redirected, name and email prefilled.',
+      },
+      {
+        icon: Sparkles,
+        title: 'Import or generate',
+        body: 'Point Poily at a form on your site and it recreates it, or describe the form you need and AI builds it on your brand.',
       },
       {
         icon: ShieldCheck,
@@ -346,11 +357,11 @@ export const CHANNELS: Channel[] = [
       theirLabel: 'form tool',
       rows: [
         { label: 'Conversational, multi-step forms', them: true, us: true },
-        { label: 'Logic jumps, hidden fields, embeds', them: true, us: true },
+        { label: 'Logic jumps, quizzes, embeds', them: true, us: true },
         { label: 'On-brand styling', them: true, us: true },
         { label: 'Submissions become real customers', them: false, us: true },
-        { label: 'Knows the submitter’s plan & usage', them: false, us: true },
-        { label: 'Triggers a sequence or onboarding flow', them: false, us: true },
+        { label: 'Knows the submitter’s plan & usage', them: false, us: 'roadmap' },
+        { label: 'Starts an email sequence on submit', them: false, us: true },
         { label: 'One customer record across every channel', them: false, us: true },
       ],
     },
@@ -361,7 +372,7 @@ export const CHANNELS: Channel[] = [
       },
       {
         q: 'How is this different from Typeform or Tally?',
-        a: 'Those collect responses into a spreadsheet you then sync somewhere. In Poily a submission becomes (or enriches) a real customer on the unified record — instantly segmentable and ready to trigger an email sequence or onboarding flow.',
+        a: 'Those collect responses into a spreadsheet you then sync somewhere. In Poily a submission becomes (or enriches) a real customer on the unified record — instantly segmentable and ready to start an email sequence.',
       },
       {
         q: 'Can I embed a form on my existing site?',
@@ -369,11 +380,11 @@ export const CHANNELS: Channel[] = [
       },
       {
         q: 'What happens after someone submits?',
-        a: 'The submission resolves to the customer record and can route, tag, notify, start a trial, or fire a lifecycle sequence — automatically, with no Zapier in between.',
+        a: 'The submission resolves to the customer record with its campaign and source attached, notifies your team, and can enroll the lead in an email sequence — automatically, with no Zapier in between. Tagging on submit and starting a trial are on the roadmap.',
       },
       {
         q: 'Do you handle spam and validation?',
-        a: 'Inline validation, clear success and error states, and spam protection are built in.',
+        a: 'Inline validation, clear success and error states, and spam protection (a bot trap plus per-visitor rate limiting) are built in.',
       },
     ],
   },
