@@ -386,13 +386,14 @@ export const CHANNELS: Channel[] = [
       'Plan, schedule, and publish across your social channels — with the leads it generates landing in the same pipeline as every other channel.',
     h1: 'Social that feeds the same pipeline as everything else.',
     keyword: 'Social',
-    intro: 'Plan a calendar, schedule, and publish across your social presence from one place.',
+    intro:
+      'Plan a calendar, schedule, and publish to LinkedIn, X, Facebook, Instagram, Threads, Bluesky, TikTok, YouTube and Pinterest — for every product you run, from one place.',
     standalone:
       'A content calendar, multi-network scheduling, drafts and approvals, and per-post performance.',
     bullets: [
-      'Unified calendar and scheduling across networks.',
-      'Drafts, approvals, and reusable on-brand templates.',
-      'Per-post performance in the same analytics layer as every channel.',
+      'One calendar across every product and network, each product in its own colour.',
+      'Drafts, approvals, and on-brand AI graphics and video.',
+      'Per-post performance, broken out by product line.',
     ],
     replaces: 'Buffer · Hootsuite · Sprout Social',
     unified:
@@ -401,13 +402,13 @@ export const CHANNELS: Channel[] = [
     featureSections: [
       {
         icon: Calendar,
-        title: 'Unified content calendar',
-        body: 'Plan and see every post across networks on one calendar.',
+        title: 'One calendar for every product',
+        body: 'See every social post, email and article across all your products on one calendar — colour-coded by product, filterable, and one click from the product that owns it.',
       },
       {
         icon: Share2,
-        title: 'Multi-network publishing',
-        body: 'Schedule and publish to your networks from one composer.',
+        title: 'Nine networks, one composer',
+        body: 'Schedule and publish to LinkedIn, X, Facebook, Instagram, Threads, Bluesky, TikTok, YouTube and Pinterest, with per-network copy and media — plus Instagram’s first comment.',
       },
       {
         icon: ClipboardList,
@@ -416,8 +417,8 @@ export const CHANNELS: Channel[] = [
       },
       {
         icon: Sparkles,
-        title: 'AI post drafting',
-        body: 'Draft posts from your content and brand, and repurpose long-form into social-ready pieces.',
+        title: 'AI posts, graphics and video',
+        body: 'Draft posts from your content and brand voice, and generate on-brand graphics and short video sized for each network.',
       },
       {
         icon: UserPlus,
@@ -427,7 +428,7 @@ export const CHANNELS: Channel[] = [
       {
         icon: LineChart,
         title: 'Performance in one place',
-        body: 'Per-post performance in the same analytics layer as every other channel.',
+        body: 'Per-post performance by network and product line, in the same analytics layer as every other channel.',
       },
     ],
     comparison: {
@@ -438,7 +439,7 @@ export const CHANNELS: Channel[] = [
         { label: 'Per-post analytics', them: true, us: true },
         { label: 'Leads land on one customer record', them: false, us: true },
         { label: 'Attributed to pipeline & MRR', them: false, us: true },
-        { label: 'Audiences shared with ads & email', them: false, us: true },
+        { label: 'Audiences shared with ads & email', them: false, us: 'roadmap' },
         { label: 'One customer record across every channel', them: false, us: true },
       ],
     },
