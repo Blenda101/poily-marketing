@@ -490,20 +490,20 @@ export const CHANNELS: Channel[] = [
     card: 'Publish content built to rank, from one CMS.',
     seoTitle: 'SaaS Content Marketing & SEO CMS — Poily',
     seoDescription:
-      'Publish SEO content from one CMS where engagement is a tracked touch on the customer timeline — content wired to revenue, not just traffic.',
-    h1: 'Content that’s wired to revenue, not just traffic.',
+      'Publish SEO content from one CMS: AI drafts grounded in your product and your own archive, a full blog site generated on every publish, on your own domain.',
+    h1: 'Content that knows your product — and everything you’ve already published.',
     keyword: 'Content',
     intro: 'A CMS and SEO workflow for publishing content built to rank — on your own domain.',
     standalone:
-      'A structured editor, on-brand templates, scheduling, and SEO guidance for titles, meta, and internal links.',
+      'A structured editor, on-brand templates, scheduling, SEO fields for titles, meta and share images, and AI-placed internal links.',
     bullets: [
       'Structured CMS with on-brand templates and scheduling.',
-      'SEO guidance: titles, meta, internal linking, refresh alerts.',
-      'Published to your own domain, fast by default.',
+      'SEO fields, internal links placed by AI, and RSS, sitemap and tag pages built for you.',
+      'Published to your own domain — its own host, or yourdomain.com/blog.',
     ],
     replaces: 'WordPress · Contentful · Surfer/Clearscope',
     unified:
-      'The difference: content engagement is a tracked touch on the unified timeline, so you can connect a blog post to the trial and the subscription it eventually produced — content measured in MRR influenced, not just sessions.',
+      'The difference: every published post is indexed back into your knowledge base, so the next draft stays consistent with what you have already said and links to it. Where it is going: content engagement as a tracked touch on the unified timeline, so a post connects to the trial and subscription it produced.',
     related: ['landing-pages', 'social', 'email'],
     featureSections: [
       {
@@ -513,38 +513,39 @@ export const CHANNELS: Channel[] = [
       },
       {
         icon: Search,
-        title: 'SEO guidance',
-        body: 'Title, meta, and keyword guidance as you write — content built to rank.',
+        title: 'SEO fields',
+        body: 'Meta title, description and share image on every post, with canonical tags, a sitemap and robots.txt generated for you. Live keyword guidance and refresh alerts are on the roadmap.',
       },
       {
         icon: Sparkles,
         title: 'AI briefs & drafts',
-        body: 'Generate briefs and first drafts grounded in your real product facts (RAG) — accurate, not generic.',
+        body: 'Plan a post from a brief and draft it section by section, grounded in your real product facts (RAG) — accurate, not generic.',
       },
       {
         icon: Link2,
-        title: 'Internal linking',
-        body: 'Smart internal-link suggestions that build topical authority.',
+        title: 'Grounded in your own archive',
+        body: 'Published posts are indexed back into your knowledge base, so AI drafts stay consistent with what you have already published and place internal links to it automatically.',
       },
       {
         icon: Globe,
-        title: 'Your own domain',
-        body: 'Publish to your own domain, fast by default.',
+        title: 'A full blog site, on your domain',
+        body: 'Every publish rebuilds the index, tag pages, RSS feed and sitemap — on its own host or under yourdomain.com/blog. Each post is also available through the API for headless sites.',
       },
       {
         icon: LineChart,
         title: 'Content → revenue',
         body: 'See the trials and subscriptions each piece influenced, not just sessions.',
+        availability: 'roadmap',
       },
     ],
     comparison: {
       theirLabel: 'CMS',
       rows: [
         { label: 'Structured editor & templates', them: true, us: true },
-        { label: 'SEO guidance', them: true, us: true },
+        { label: 'SEO fields, sitemap & RSS', them: true, us: true },
         { label: 'Publish to your domain', them: true, us: true },
-        { label: 'Engagement on one customer record', them: false, us: true },
-        { label: 'Content attributed to MRR', them: false, us: true },
+        { label: 'Engagement on one customer record', them: false, us: 'roadmap' },
+        { label: 'Content attributed to MRR', them: false, us: 'roadmap' },
         { label: 'AI grounded in your product knowledge', them: false, us: true },
         { label: 'One customer record across every channel', them: false, us: true },
       ],
@@ -556,15 +557,15 @@ export const CHANNELS: Channel[] = [
       },
       {
         q: 'How is this different from WordPress plus an SEO tool?',
-        a: 'Those publish and score content. Poily also connects each piece to the trials and subscriptions it influenced — content measured in revenue, not just traffic.',
+        a: 'Those publish and score content. Poily drafts from your own product knowledge and your published archive, so posts stay accurate and link to each other. Connecting each piece to the trials and subscriptions it influenced is on the roadmap.',
       },
       {
         q: 'Can AI write content?',
-        a: 'Yes — briefs and first drafts grounded in your real product facts and brand (vector RAG), so it’s accurate and on-message, not generic.',
+        a: 'Yes — planned from a brief and drafted section by section, grounded in your real product facts, your brand, and what you have already published (vector RAG), so it’s accurate and on-message, not generic.',
       },
       {
         q: 'Can I measure content’s impact on revenue?',
-        a: 'Yes — engagement is a tracked touch on the unified timeline, so you can attribute a post to the MRR it influenced.',
+        a: 'Not yet. Published posts are not view-tracked today; making engagement a touch on the unified timeline, attributable to the MRR it influenced, is on the roadmap.',
       },
     ],
   },
