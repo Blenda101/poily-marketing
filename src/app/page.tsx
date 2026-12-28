@@ -178,7 +178,7 @@ export default function HomePage() {
                 eyebrow="The wedge"
                 href="/platform/plans-entitlements"
                 title="Plan &amp; Entitlement Builder"
-                body="Define plans and gates once — Poily becomes the source of truth. Your pricing page renders live from the same plans your products enforce, so the price you publish and the price you charge can never drift.">
+                body="Define plans and gates once — Poily becomes the source of truth. Your pricing page renders live from the same plans your products enforce, so the price you publish and the price you charge can never drift. When a customer outgrows self-serve: a custom plan from your registry, sent as a live deal room.">
                 <PlanMotif />
               </FeatureTile>
 

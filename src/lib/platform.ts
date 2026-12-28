@@ -20,6 +20,7 @@ import {
   Filter,
   DollarSign,
   Megaphone,
+  MessagesSquare,
 } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import type { Comparison, Faq, FeatureSection } from '@/lib/channels'
@@ -101,7 +102,7 @@ export const CAPABILITIES: Capability[] = [
       'Monthly, yearly, lifetime and per-seat prices, with trials',
       'Features, quotas and usage meters in one registry',
     ],
-    related: ['checkout-trials', 'paywalls', 'attribution'],
+    related: ['custom-plans', 'checkout-trials', 'paywalls', 'attribution'],
     detail: {
       seoTitle: 'SaaS Plan & Entitlement Builder — Poily',
       seoDescription:
@@ -116,7 +117,7 @@ export const CAPABILITIES: Capability[] = [
         'Lines and tiers with inheritance — define a feature once, every tier above gets it.',
         'Monthly, yearly, lifetime and per-seat pricing, with per-plan trial lengths.',
         'A feature registry: on/off features, quotas and usage meters.',
-        'A limit policy per meter — block, charge overage, or route to sales.',
+        'A limit policy per meter — block, route to sales, or declare an overage rate.',
       ],
       replaces: 'Hard-coded feature flags · plan-rules spreadsheets · in-house entitlement code',
       unified:
@@ -157,7 +158,7 @@ export const CAPABILITIES: Capability[] = [
         theirLabel: 'billing tool',
         rows: [
           { label: 'Prices, intervals and trials', them: true, us: true },
-          { label: 'Checkout and subscriptions', them: true, us: true },
+          { label: 'Checkout and subscriptions', them: true, us: 'next' },
           { label: 'Features, quotas and usage limits per plan', them: false, us: true },
           { label: 'Tiers that inherit features', them: false, us: true },
           { label: 'Pricing page rendered live from your plans', them: false, us: true },
@@ -347,16 +348,102 @@ export const CAPABILITIES: Capability[] = [
   },
   {
     slug: 'custom-plans',
-    name: 'Custom plans & sales-assist',
+    name: 'Custom plans & quotes',
     group: 'monetization',
     icon: Handshake,
-    card: 'When a customer outgrows self-serve, hand them to sales — with the context to close.',
+    card: 'When a customer outgrows self-serve: a custom plan from your own registry, sent as a quote they open in a live deal room.',
     points: [
-      'Shareable quotes in a live deal room, with chat and resources beside the quote',
+      'Custom plans drafted from any plan, inheritance intact',
+      'A live deal room per quote, with chat and resources beside it',
       'Deals and quotes live on the same account record',
-      'Custom plans built from the same feature registry',
     ],
-    related: ['plans-entitlements', 'crm-segmentation'],
+    related: ['plans-entitlements', 'crm-segmentation', 'billing-portal'],
+    detail: {
+      seoTitle: 'Custom Plans, Quotes & Deal Rooms for SaaS — Poily',
+      seoDescription:
+        'Build custom SaaS pricing from your own feature registry and send it as a quote your customer opens in a live deal room — always current, with chat and resources beside it. No PDFs, no version chains.',
+      h1: 'Custom plans and quotes, built from the plans you already have.',
+      keyword: 'quotes',
+      intro:
+        'When a customer outgrows self-serve, draft a custom plan from your own feature registry and send it as a quote they open in a live deal room — always the current version, with chat and resources beside it.',
+      standalone:
+        'Start from any plan and duplicate it as a draft. Inheritance is preserved, so the draft resolves exactly like its source until you change the deltas. Attach it to a quote on the account, and the customer gets one stable link that always shows the current quote — update it and their link is already fresh.',
+      bullets: [
+        'Custom plans duplicated from any base plan, built from the same feature registry.',
+        'One stable deal-room link per quote — always the current version, never v3-final.pdf.',
+        'Chat and a resources panel beside the quote, so negotiation happens in place.',
+        'The deal you cut for one customer never shows up on your pricing page.',
+      ],
+      replaces: 'Quote PDFs · pricing spreadsheets · email threads with v3-final attachments',
+      unified:
+        'The difference: the quote is built from your real plans. A custom plan is a draft of a registry plan, so its features and limits mean exactly what they mean everywhere else in Poily — and the quote sits on the same account record as the customer’s contacts and lifecycle stage. Where it is going: acceptance that provisions the plan automatically on every stack.',
+      featureSections: [
+        {
+          icon: Layers,
+          title: 'Drafts that inherit',
+          body: 'Duplicate any plan as a custom draft. Inheritance is preserved, so it resolves exactly like its source until you edit the deltas — more seats, a higher quota, a feature switched on.',
+        },
+        {
+          icon: Link2,
+          title: 'A live deal room',
+          body: 'Every quote gets a stable, shareable link that is always current. Change the quote and the customer’s link already shows it — nothing to re-send.',
+        },
+        {
+          icon: MessagesSquare,
+          title: 'Negotiate in place',
+          body: 'A chat thread beside the quote for questions and pushback, and a resources panel for the docs, links and collateral that close the deal.',
+        },
+        {
+          icon: Lock,
+          title: 'Private by design',
+          body: 'Draft and custom plans never reach the public plan catalog, so a price you agree with one customer never appears on your pricing page.',
+        },
+        {
+          icon: Users,
+          title: 'On the account record',
+          body: 'Quotes attach to the account, alongside its contacts, lifecycle stage and sales-assisted motion — not in a separate sales tool.',
+        },
+        {
+          icon: RefreshCw,
+          title: 'Acceptance into provisioning',
+          body: 'For products connected to Poily’s entitlement sync, acceptance kicks off provisioning. Other stacks provision by hand — Poily won’t switch on access it can’t verify. Automatic provisioning on every stack is on the roadmap.',
+        },
+      ],
+      comparison: {
+        theirLabel: 'quote tool',
+        rows: [
+          { label: 'Custom pricing and quotes', them: true, us: true },
+          { label: 'A shareable quote link', them: true, us: true },
+          { label: 'Quotes built from the same feature registry your app enforces', them: false, us: true },
+          { label: 'Always-current link — no re-sent PDFs', them: true, us: true },
+          { label: 'Chat and resources beside the quote', them: true, us: true },
+          { label: 'Acceptance applies the plan as an entitlement grant', them: false, us: true },
+          { label: 'Custom deals never leak to your pricing page', them: false, us: true },
+        ],
+      },
+      faq: [
+        {
+          q: 'Shopping for CPQ?',
+          a: 'This is the light version — custom plans from your own feature registry, a quote the customer opens as a live deal room, and none of the approval-chain machinery.',
+        },
+        {
+          q: 'Will a custom deal show up on my pricing page?',
+          a: 'No. Draft and custom plans never reach the public plan catalog, so your pricing page only ever shows the plans you have made active for everyone.',
+        },
+        {
+          q: 'What happens when the customer accepts?',
+          a: 'For products connected to Poily’s entitlement sync, acceptance kicks off provisioning. For other stacks, acceptance is recorded and you provision the plan yourself — Poily won’t switch on access it can’t verify. Automatic provisioning on every stack is on the roadmap.',
+        },
+        {
+          q: 'Can the customer negotiate in the deal room?',
+          a: 'Yes — there is a chat thread beside the quote, and a resources panel for anything they need to decide. When you revise the quote, the same link shows the new version.',
+        },
+        {
+          q: 'Is there e-signature or an approval workflow?',
+          a: 'Not today. The deal room is built for clarity rather than paperwork: one current quote, a conversation, and the resources around it.',
+        },
+      ],
+    },
   },
 
   /* ───────────────────────────── Platform ───────────────────────────── */
