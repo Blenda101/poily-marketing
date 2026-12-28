@@ -57,8 +57,8 @@ const MODES: { icon: LucideIcon; title: string; body: string }[] = [
   },
   {
     icon: TerminalSquare,
-    title: 'Prompts tuned for your agent',
-    body: 'Copy a ready-made prompt for each feature — tuned for Lovable, Bolt, Cursor, Claude Code or Codex — and your agent wires it in.',
+    title: 'Prompts for your agent',
+    body: 'Ready-made prompts for connecting your catalog, features and knowledge — paste into whichever agent you use, and it wires them in.',
   },
   {
     icon: Bot,
@@ -82,7 +82,7 @@ const POWER: { icon: LucideIcon; title: string; body: string }[] = [
   {
     icon: CreditCard,
     title: 'Checkout & subscriptions',
-    body: 'Stripe checkout, trials, upgrades and webhooks handled — not hand-rolled.',
+    body: 'Your plans flow into your Stripe — prices, webhooks and subscription state sync back. Poily-hosted checkout and trials are coming next.',
   },
   {
     icon: Gauge,

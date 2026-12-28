@@ -1,4 +1,5 @@
 import { Sparkles, Compass, ShieldCheck } from 'lucide-react'
+import { RoadmapMark } from '@/components/RoadmapBadge'
 
 /**
  * "Actionable Intelligence" — the DECIDE half of Poily Intelligence (pairs with the MAKE
@@ -19,9 +20,10 @@ export default function Intelligence() {
             AI that knows your plans — not just your clicks.
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink-mid max-w-[34rem]">
-            Most AI marketing tools only see clicks and copy, so they guess. Poily&rsquo;s AI sees
-            plans, entitlements, usage, and revenue — so it can tell you what&rsquo;s actually
-            driving MRR, and what to do next.
+            Most AI marketing tools only see clicks and copy, so they guess. Poily&rsquo;s AI is
+            grounded in your plans, entitlements and product knowledge. Today the Lifecycle Coach
+            turns that into a lifecycle plan you approve step by step. Ask Poily — questions about
+            what is driving upgrades and revenue — is on the roadmap.
           </p>
           <p className="mt-6 flex items-start gap-2.5 text-[14px] text-ink-soft">
             <ShieldCheck size={18} strokeWidth={2} className="text-brand shrink-0 mt-0.5" />
@@ -47,6 +49,7 @@ function AskCard() {
       <div className="flex items-center gap-2.5 px-5 py-3.5 border-b border-line-violet bg-cream/70">
         <Sparkles size={15} strokeWidth={2} className="text-brand" />
         <span className="text-[13px] font-medium text-ink">Ask Poily</span>
+        <RoadmapMark />
         <span className="ml-auto text-[11px] text-ink-faint">Acme · sample</span>
       </div>
 

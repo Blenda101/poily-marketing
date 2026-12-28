@@ -140,7 +140,7 @@ export const CAPABILITIES: Capability[] = [
         {
           icon: ShieldAlert,
           title: 'Limits with a policy',
-          body: 'Decide what happens at the cap for each meter: block, charge overage at your per-unit price, or hand the customer to sales.',
+          body: 'Decide what happens at the cap for each meter — block, route the customer to sales, or declare a per-unit overage rate. The policy lives in Poily; your app enforces it. Billing an overage automatically is on the roadmap.',
         },
         {
           icon: RadioTower,
@@ -180,7 +180,7 @@ export const CAPABILITIES: Capability[] = [
         },
         {
           q: 'What happens when a customer hits a limit?',
-          a: 'You choose per meter: block, charge overage at a per-unit price, or route the customer to sales. Unlimited is a first-class value, not a big number.',
+          a: 'You choose per meter: block, route the customer to sales, or declare a per-unit overage rate. The policy lives in Poily and your app enforces it where it already checks access. Poily enforces AI credits itself: today it blocks at the ceiling or points the customer to sales, and billing an overage automatically is on the roadmap. Unlimited is a first-class value, not a big number.',
         },
         {
           q: 'How does my pricing page stay in sync?',
@@ -194,32 +194,31 @@ export const CAPABILITIES: Capability[] = [
     name: 'Marketing-to-revenue attribution',
     group: 'closed-loop',
     icon: Repeat,
-    card: 'Follow every touch from first visit to trial to subscription — and know what actually drives MRR.',
+    card: 'Capture every touch from first visit to lead on one customer record. Following it through to subscription and MRR is on the roadmap.',
     points: [
       'Source, campaign and referrer captured automatically',
       'First and latest touch on every customer',
-      'Funnels that end at subscriptions, not form fills',
+      'Lead funnel and campaign-performance reports',
     ],
     related: ['analytics', 'crm-segmentation', 'plans-entitlements'],
     detail: {
       seoTitle: 'Marketing-to-Revenue Attribution for SaaS — Poily',
       seoDescription:
-        'Connect every ad click, email, page and form to the trial and subscription it created. Poily captures source and campaign automatically and follows the funnel all the way to MRR.',
-      h1: 'Know which marketing turns into revenue.',
-      keyword: 'revenue',
+        'Capture source, campaign, referrer and first and latest touch on every customer automatically — with lead-funnel and campaign reports, and revenue attribution on the roadmap.',
+      h1: 'Know where every customer really came from.',
+      keyword: 'came from',
       intro:
-        'Every touch — ad click, email, page view, form, post — lands on one customer record and is followed from first visit to trial to subscription. Attribution that ends at MRR, not at the lead.',
+        'Every touch — email, page, form, post — lands on one customer record, with first and latest touch kept side by side. Following it on through trial and subscription to MRR is the roadmap half.',
       standalone:
         'Source capture without the busywork. Poily records all five UTM parameters, the referrer, the placement and the post a visitor came from, then keeps first and latest touch on every contact. Reports show where leads come from, how they move through the funnel and which campaigns perform.',
       bullets: [
         'All five UTM parameters, referrer and landing placement — captured automatically.',
         'First touch and latest touch kept on every customer.',
         'Source, funnel and campaign-performance reports out of the box.',
-        'Segments built straight from attribution — by source, campaign or recency.',
       ],
       replaces: 'UTM spreadsheets · stitched GA + CRM + billing exports · attribution add-ons',
       unified:
-        'The difference: Poily owns your plans, so the conversion it measures is the subscription itself — on a known plan, at a known price. Marketing tools stop at the lead; analytics tools stop at the session. Poily follows the money.',
+        'The difference: attribution lives on the same customer record as your plans. Today it follows people from first touch to lead. Because Poily also holds each account’s plan and price, the next step is measuring the subscription itself — where marketing tools stop at the lead and analytics tools stop at the session.',
       featureSections: [
         {
           icon: Link2,
@@ -277,7 +276,7 @@ export const CAPABILITIES: Capability[] = [
         },
         {
           q: 'How does Poily know the revenue?',
-          a: 'Poily owns your plans and runs on Stripe, so a subscription is a known plan at a known price — no CSV joins between your CRM and billing.',
+          a: 'Not yet. Poily already holds each account’s plan and its price, so committed revenue by source is a reporting view away — no CSV joins between your CRM and billing. It is on the roadmap.',
         },
         {
           q: 'Does it replace Google Analytics?',
@@ -292,19 +291,21 @@ export const CAPABILITIES: Capability[] = [
   },
   {
     slug: 'checkout-trials',
+    availability: 'next',
     name: 'Checkout & trials on Stripe',
     group: 'monetization',
     icon: CreditCard,
     card: 'Checkout straight from your plan catalog — prices, intervals and trials exactly as you defined them.',
     points: [
       'Stripe Checkout generated from your plans',
-      'Card-required free trials, length set per plan',
+      'Free trials, length set per plan',
       'Subscriptions kept in sync with every Stripe event',
     ],
     related: ['plans-entitlements', 'billing-portal'],
   },
   {
     slug: 'billing-portal',
+    availability: 'next',
     name: 'Branded billing portal',
     group: 'monetization',
     icon: Receipt,
@@ -351,8 +352,8 @@ export const CAPABILITIES: Capability[] = [
     icon: Handshake,
     card: 'When a customer outgrows self-serve, hand them to sales — with the context to close.',
     points: [
-      'Limits can route customers to sales instead of a wall',
-      'Pipeline and opportunities on the same customer record',
+      'Shareable quotes in a live deal room, with chat and resources beside the quote',
+      'Deals and quotes live on the same account record',
       'Custom plans built from the same feature registry',
     ],
     related: ['plans-entitlements', 'crm-segmentation'],
@@ -393,7 +394,7 @@ export const CAPABILITIES: Capability[] = [
     card: 'One source of truth across every product and every channel.',
     points: [
       'Lead, funnel and campaign dashboards',
-      'Per-line and portfolio-wide views',
+      'Per-line and portfolio-wide lead and campaign views',
       'AI usage and spend, tracked to the credit',
     ],
     related: ['attribution', 'pricing-experiments'],
