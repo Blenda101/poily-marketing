@@ -140,7 +140,7 @@ export const CAPABILITIES: Capability[] = [
         {
           icon: ShieldAlert,
           title: 'Limits with a policy',
-          body: 'Decide what happens at the cap for each meter — block, or charge overage at your per-unit price. The policy lives in Poily; your app enforces it (Poily enforces AI credits itself).',
+          body: 'Decide what happens at the cap for each meter — block, route the customer to sales, or declare a per-unit overage rate. The policy lives in Poily; your app enforces it. Billing an overage automatically is on the roadmap.',
         },
         {
           icon: RadioTower,
@@ -180,7 +180,7 @@ export const CAPABILITIES: Capability[] = [
         },
         {
           q: 'What happens when a customer hits a limit?',
-          a: 'You choose per meter: block, or charge overage at a per-unit price. The policy lives in Poily and your app enforces it where it already checks access. Unlimited is a first-class value, not a big number. Routing a customer to sales automatically at a limit is on the roadmap.',
+          a: 'You choose per meter: block, route the customer to sales, or declare a per-unit overage rate. The policy lives in Poily and your app enforces it where it already checks access. Poily enforces AI credits itself: today it blocks at the ceiling or points the customer to sales, and billing an overage automatically is on the roadmap. Unlimited is a first-class value, not a big number.',
         },
         {
           q: 'How does my pricing page stay in sync?',
