@@ -190,7 +190,7 @@ export default function HomePage() {
                 tag="closed-loop"
                 href="/platform/attribution"
                 title="Marketing-to-revenue attribution"
-                body="Capture every touch — source, campaign, first and latest — on the customer record. Connecting each to the subscription it created is on the roadmap.">
+                body="Capture every touch — source, campaign, first and latest — on the customer record. Connecting each to the subscription it created is coming next.">
                 <AttributionMotif />
               </FeatureTile>
 

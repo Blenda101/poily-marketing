@@ -37,7 +37,7 @@ const steps = [
     icon: Repeat,
     title: 'Attribute',
     body: 'The first touch is credited with real MRR — and the loop feeds your next campaign.',
-    roadmap: true,
+    next: true,
   },
 ]
 
@@ -81,6 +81,7 @@ export default function HowItWorks() {
               <h3 className="mt-5 flex flex-wrap items-center gap-2 font-display text-[18px] font-bold text-ink">
                 {s.title}
                 {'roadmap' in s && s.roadmap && <RoadmapMark />}
+                {'next' in s && s.next && <RoadmapMark kind="next" />}
               </h3>
               <p className="mt-1.5 text-[14px] leading-relaxed text-ink-mid max-w-[15rem]">{s.body}</p>
             </li>
