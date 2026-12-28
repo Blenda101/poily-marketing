@@ -82,7 +82,7 @@ const POWER: { icon: LucideIcon; title: string; body: string }[] = [
   {
     icon: CreditCard,
     title: 'Checkout & subscriptions',
-    body: 'Stripe checkout, trials, upgrades and webhooks handled — not hand-rolled.',
+    body: 'Your plans flow into your Stripe — prices, webhooks and subscription state sync back. Poily-hosted checkout and trials are coming next.',
   },
   {
     icon: Gauge,

@@ -8,6 +8,7 @@ import ChannelCard, { FamilyTag } from '@/components/ChannelCard'
 import { channelVisuals, flavorVisuals } from '@/components/channel-visuals'
 import { CHANNELS, channelBySlug, FAMILIES } from '@/lib/channels'
 import { RoadmapBadge, RoadmapBanner, RoadmapMark, RoadmapNote } from '@/components/RoadmapBadge'
+import { isPlanned } from '@/lib/availability'
 
 /** Highlight the channel's keyword within the H1 in brand violet. */
 function highlightKeyword(text: string, keyword?: string) {
@@ -50,12 +51,12 @@ export default function ChannelDetailPage({ params }: { params: { slug: string }
   const Icon = channel.icon
   const Visual = channelVisuals[channel.slug]
   const related = channel.related.map(channelBySlug).filter(Boolean) as typeof CHANNELS
-  const onRoadmap = channel.availability === 'roadmap'
+  const onRoadmap = isPlanned(channel.availability)
   // Any marked part on the page earns the note that explains what the mark means.
   const hasRoadmapPart =
     onRoadmap ||
-    (channel.featureSections ?? []).some((f) => f.availability === 'roadmap') ||
-    (channel.comparison?.rows ?? []).some((r) => r.us === 'roadmap')
+    (channel.featureSections ?? []).some((f) => isPlanned(f.availability)) ||
+    (channel.comparison?.rows ?? []).some((r) => isPlanned(r.us))
 
   return (
     <>
@@ -78,7 +79,7 @@ export default function ChannelDetailPage({ params }: { params: { slug: string }
                   <Icon size={24} strokeWidth={2} />
                 </span>
                 <FamilyTag family={channel.family} />
-                {onRoadmap && <RoadmapBadge />}
+                {onRoadmap && <RoadmapBadge kind={channel.availability} />}
               </div>
               <h1 className="mt-5 font-display text-[clamp(32px,4.4vw,54px)] font-extrabold leading-[1.06] tracking-[-0.02em] text-ink">
                 {highlightKeyword(channel.h1, channel.keyword)}
@@ -86,7 +87,7 @@ export default function ChannelDetailPage({ params }: { params: { slug: string }
               <p className="mt-5 max-w-2xl text-[18px] leading-relaxed text-ink-mid">{channel.intro}</p>
               {onRoadmap && (
                 <div className="max-w-2xl">
-                  <RoadmapBanner name={channel.name} />
+                  <RoadmapBanner name={channel.name} kind={channel.availability} />
                 </div>
               )}
               <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
@@ -179,7 +180,7 @@ export default function ChannelDetailPage({ params }: { params: { slug: string }
                     </div>
                     <div className="mt-4 flex flex-wrap items-center gap-2">
                       <h3 className="font-display text-[17px] font-bold text-ink">{f.title}</h3>
-                      {f.availability === 'roadmap' && <RoadmapMark />}
+                      {isPlanned(f.availability) && <RoadmapMark kind={f.availability} />}
                     </div>
                     <p className="mt-1.5 text-[14px] leading-relaxed text-ink-mid">{f.body}</p>
                   </div>
@@ -285,8 +286,8 @@ export default function ChannelDetailPage({ params }: { params: { slug: string }
                           )}
                         </td>
                         <td className="bg-brand-tint/40 px-4 py-3.5 text-center">
-                          {r.us === 'roadmap' ? (
-                            <RoadmapMark />
+                          {isPlanned(r.us) ? (
+                            <RoadmapMark kind={r.us} />
                           ) : r.us ? (
                             <Check size={18} strokeWidth={2.5} className="inline text-brand" />
                           ) : (

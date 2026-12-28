@@ -140,7 +140,7 @@ export const CAPABILITIES: Capability[] = [
         {
           icon: ShieldAlert,
           title: 'Limits with a policy',
-          body: 'Decide what happens at the cap for each meter: block, charge overage at your per-unit price, or hand the customer to sales.',
+          body: 'Decide what happens at the cap for each meter — block, or charge overage at your per-unit price. The policy lives in Poily; your app enforces it (Poily enforces AI credits itself).',
         },
         {
           icon: RadioTower,
@@ -180,7 +180,7 @@ export const CAPABILITIES: Capability[] = [
         },
         {
           q: 'What happens when a customer hits a limit?',
-          a: 'You choose per meter: block, charge overage at a per-unit price, or route the customer to sales. Unlimited is a first-class value, not a big number.',
+          a: 'You choose per meter: block, or charge overage at a per-unit price. The policy lives in Poily and your app enforces it where it already checks access. Unlimited is a first-class value, not a big number. Routing a customer to sales automatically at a limit is on the roadmap.',
         },
         {
           q: 'How does my pricing page stay in sync?',
@@ -292,19 +292,21 @@ export const CAPABILITIES: Capability[] = [
   },
   {
     slug: 'checkout-trials',
+    availability: 'next',
     name: 'Checkout & trials on Stripe',
     group: 'monetization',
     icon: CreditCard,
     card: 'Checkout straight from your plan catalog — prices, intervals and trials exactly as you defined them.',
     points: [
       'Stripe Checkout generated from your plans',
-      'Card-required free trials, length set per plan',
+      'Free trials, length set per plan',
       'Subscriptions kept in sync with every Stripe event',
     ],
     related: ['plans-entitlements', 'billing-portal'],
   },
   {
     slug: 'billing-portal',
+    availability: 'next',
     name: 'Branded billing portal',
     group: 'monetization',
     icon: Receipt,
@@ -351,8 +353,8 @@ export const CAPABILITIES: Capability[] = [
     icon: Handshake,
     card: 'When a customer outgrows self-serve, hand them to sales — with the context to close.',
     points: [
-      'Limits can route customers to sales instead of a wall',
-      'Pipeline and opportunities on the same customer record',
+      'Shareable quotes in a live deal room, with chat and resources beside the quote',
+      'Deals and quotes live on the same account record',
       'Custom plans built from the same feature registry',
     ],
     related: ['plans-entitlements', 'crm-segmentation'],

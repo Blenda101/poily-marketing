@@ -27,7 +27,7 @@ export default function CapabilityCard({
       </div>
       <h3 className="mt-4 flex flex-wrap items-center gap-2 font-display text-[18px] font-bold text-ink">
         {c.name}
-        {c.availability === 'roadmap' && <RoadmapMark />}
+        {c.availability && <RoadmapMark kind={c.availability} />}
       </h3>
       <p className={`mt-1.5 text-[14px] leading-relaxed text-ink-mid ${wide ? 'max-w-2xl' : ''}`}>{c.card}</p>
       <ul className={`mt-4 flex-1 ${wide ? 'grid gap-2 sm:grid-cols-3 sm:gap-6' : 'space-y-2'}`}>

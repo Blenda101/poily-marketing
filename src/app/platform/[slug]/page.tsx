@@ -8,6 +8,7 @@ import { FamilyTag } from '@/components/ChannelCard'
 import CapabilityCard from '@/components/CapabilityCard'
 import { CAPABILITIES, CAPABILITY_GROUPS, capabilityBySlug, type Capability } from '@/lib/platform'
 import { RoadmapMark, RoadmapNote } from '@/components/RoadmapBadge'
+import { isPlanned } from '@/lib/availability'
 
 /** Only capabilities with a `detail` block get a page; the rest live on the /platform hub. */
 export const dynamicParams = false
@@ -47,8 +48,8 @@ export default function CapabilityPage({ params }: { params: { slug: string } })
   const related = cap.related.map(capabilityBySlug).filter(Boolean) as Capability[]
   // The capability ships; parts of it may not. Any marked part earns the explaining note.
   const hasRoadmapPart =
-    (d.featureSections ?? []).some((f) => f.availability === 'roadmap') ||
-    (d.comparison?.rows ?? []).some((r) => r.us === 'roadmap')
+    (d.featureSections ?? []).some((f) => isPlanned(f.availability)) ||
+    (d.comparison?.rows ?? []).some((r) => isPlanned(r.us))
 
   const faqJsonLd = d.faq?.length
     ? {
@@ -154,7 +155,7 @@ export default function CapabilityPage({ params }: { params: { slug: string } })
                   </div>
                   <div className="mt-4 flex flex-wrap items-center gap-2">
                     <h3 className="font-display text-[17px] font-bold text-ink">{f.title}</h3>
-                    {f.availability === 'roadmap' && <RoadmapMark />}
+                    {isPlanned(f.availability) && <RoadmapMark kind={f.availability} />}
                   </div>
                   <p className="mt-1.5 text-[14px] leading-relaxed text-ink-mid">{f.body}</p>
                 </div>
@@ -194,8 +195,8 @@ export default function CapabilityPage({ params }: { params: { slug: string } })
                           )}
                         </td>
                         <td className="bg-brand-tint/40 px-4 py-3.5 text-center">
-                          {r.us === 'roadmap' ? (
-                            <RoadmapMark />
+                          {isPlanned(r.us) ? (
+                            <RoadmapMark kind={r.us} />
                           ) : r.us ? (
                             <Check size={18} strokeWidth={2.5} className="inline text-brand" />
                           ) : (
