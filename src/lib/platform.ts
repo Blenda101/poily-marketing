@@ -181,7 +181,7 @@ export const CAPABILITIES: Capability[] = [
         },
         {
           q: 'What happens when a customer hits a limit?',
-          a: 'You choose per meter: block, route the customer to sales, or declare a per-unit overage rate. The policy lives in Poily and your app enforces it where it already checks access. Poily enforces AI credits itself: today it blocks at the ceiling or points the customer to sales, and billing an overage automatically is on the roadmap. Unlimited is a first-class value, not a big number.',
+          a: 'You choose per meter: block, route the customer to sales, or declare a per-unit overage rate. The policy lives in Poily and your app enforces it where it already checks access. Poily enforces AI credits itself: today it blocks at the ceiling or points the customer to sales. When an account uses up its AI credits, Poily automatically routes it to sales as a candidate for your team to pick up. Billing an overage automatically is on the roadmap. Unlimited is a first-class value, not a big number.',
         },
         {
           q: 'How does my pricing page stay in sync?',
