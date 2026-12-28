@@ -23,6 +23,7 @@ import {
 } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import type { Comparison, Faq, FeatureSection } from '@/lib/channels'
+import type { Availability } from '@/lib/availability'
 
 /**
  * The /platform hub: what sits UNDER the channels. Two groups — Monetization (the wedge:
@@ -81,6 +82,8 @@ export type Capability = {
   card: string
   /** hub-card bullets (what it does, concretely) */
   points: string[]
+  /** omit when shipped; 'roadmap' marks the card */
+  availability?: Availability
   related: string[]
   detail?: CapabilityDetail
 }
@@ -159,7 +162,7 @@ export const CAPABILITIES: Capability[] = [
           { label: 'Tiers that inherit features', them: false, us: true },
           { label: 'Pricing page rendered live from your plans', them: false, us: true },
           { label: 'Plans across a multi-product portfolio', them: false, us: true },
-          { label: 'Marketing segmented and attributed by plan', them: false, us: true },
+          { label: 'Marketing segmented and attributed by plan', them: false, us: 'roadmap' },
         ],
       },
       faq: [
@@ -249,6 +252,7 @@ export const CAPABILITIES: Capability[] = [
           icon: Users,
           title: 'Act on it',
           body: 'Turn any slice — a source, a campaign, a cohort — into a segment and target it from any channel in one click.',
+          availability: 'roadmap',
         },
       ],
       comparison: {
@@ -259,7 +263,7 @@ export const CAPABILITIES: Capability[] = [
           { label: 'First and latest touch on the customer record', them: false, us: true },
           { label: 'Funnel through trial to subscription', them: false, us: 'roadmap' },
           { label: 'Revenue by source, on your real plans', them: false, us: 'roadmap' },
-          { label: 'Segments you can market to directly', them: false, us: true },
+          { label: 'Segments you can market to directly', them: false, us: 'roadmap' },
         ],
       },
       faq: [
@@ -314,6 +318,7 @@ export const CAPABILITIES: Capability[] = [
   },
   {
     slug: 'paywalls',
+    availability: 'roadmap',
     name: 'Paywalls & upgrade prompts',
     group: 'monetization',
     icon: Lock,
@@ -327,6 +332,7 @@ export const CAPABILITIES: Capability[] = [
   },
   {
     slug: 'pricing-experiments',
+    availability: 'roadmap',
     name: 'Pricing experiments',
     group: 'monetization',
     icon: FlaskConical,
@@ -360,7 +366,7 @@ export const CAPABILITIES: Capability[] = [
     icon: Zap,
     card: 'Journeys that react to what customers do — and to the plan they’re on.',
     points: [
-      'Triggers on forms, new leads, tags, usage and plan changes',
+      'Triggers on forms, new leads and tags (usage and plan-change triggers are on the roadmap)',
       'Email, delays and branching conditions in one flow',
       'Lifecycle suggestions on what to send next',
     ],
@@ -374,7 +380,7 @@ export const CAPABILITIES: Capability[] = [
     card: 'One record per customer — contacts, accounts, pipeline and the plan they pay for.',
     points: [
       'Contacts, accounts, notes and pipeline in one place',
-      'Live segments by source, behavior, recency and plan',
+      'Lead scoring, lifecycle stage and consent on every contact',
       'Export and erase requests handled for you',
     ],
     related: ['attribution', 'automation'],

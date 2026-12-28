@@ -178,7 +178,7 @@ export default function HomePage() {
                 eyebrow="The wedge"
                 href="/platform/plans-entitlements"
                 title="Plan &amp; Entitlement Builder"
-                body="Define plans and gates once — Poily becomes the source of truth. The same plan renders your pricing page, in-app billing portal, and onboarding, so the price you publish and the price you charge can never drift.">
+                body="Define plans and gates once — Poily becomes the source of truth. Your pricing page renders live from the same plans your products enforce, so the price you publish and the price you charge can never drift.">
                 <PlanMotif />
               </FeatureTile>
 
@@ -190,7 +190,7 @@ export default function HomePage() {
                 tag="closed-loop"
                 href="/platform/attribution"
                 title="Marketing-to-revenue attribution"
-                body="Connect every touch — ad click, email, content — to the subscription it created. Know what drives MRR, not just clicks.">
+                body="Capture every touch — source, campaign, first and latest — on the customer record. Connecting each to the subscription it created is on the roadmap.">
                 <AttributionMotif />
               </FeatureTile>
 
@@ -199,13 +199,13 @@ export default function HomePage() {
                 className="reveal reveal-d2"
                 icon={Zap}
                 title="Automation & lifecycle"
-                body="Triggers that understand usage and entitlements, not just opens and clicks."
+                body="Sequences started by forms, leads and tags — with lifecycle suggestions on what to send next."
               />
               <SmallCapability
                 className="reveal reveal-d3"
                 icon={Users}
                 title="CRM, leads & segmentation"
-                body="Full first-touch-to-revenue history, segmented by behavior and by plan."
+                body="Contacts, accounts and pipeline, with first- and latest-touch history on one record."
               />
               <SmallCapability
                 className="reveal reveal-d4"

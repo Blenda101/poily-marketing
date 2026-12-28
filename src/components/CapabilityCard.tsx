@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Check } from 'lucide-react'
 import { FamilyTag } from '@/components/ChannelCard'
+import { RoadmapMark } from '@/components/RoadmapBadge'
 import { capabilityHref, type Capability } from '@/lib/platform'
 
 /**
@@ -24,7 +25,10 @@ export default function CapabilityCard({
         </div>
         <FamilyTag family={c.group} />
       </div>
-      <h3 className="mt-4 font-display text-[18px] font-bold text-ink">{c.name}</h3>
+      <h3 className="mt-4 flex flex-wrap items-center gap-2 font-display text-[18px] font-bold text-ink">
+        {c.name}
+        {c.availability === 'roadmap' && <RoadmapMark />}
+      </h3>
       <p className={`mt-1.5 text-[14px] leading-relaxed text-ink-mid ${wide ? 'max-w-2xl' : ''}`}>{c.card}</p>
       <ul className={`mt-4 flex-1 ${wide ? 'grid gap-2 sm:grid-cols-3 sm:gap-6' : 'space-y-2'}`}>
         {c.points.map((p) => (
