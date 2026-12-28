@@ -23,7 +23,7 @@ export default function Intelligence() {
             Most AI marketing tools only see clicks and copy, so they guess. Poily&rsquo;s AI is
             grounded in your plans, entitlements and product knowledge. Today the Lifecycle Coach
             turns that into a lifecycle plan you approve step by step. Ask Poily — questions about
-            what is driving upgrades and revenue — is on the roadmap.
+            what is driving upgrades and revenue — is coming next.
           </p>
           <p className="mt-6 flex items-start gap-2.5 text-[14px] text-ink-soft">
             <ShieldCheck size={18} strokeWidth={2} className="text-brand shrink-0 mt-0.5" />
@@ -49,7 +49,7 @@ function AskCard() {
       <div className="flex items-center gap-2.5 px-5 py-3.5 border-b border-line-violet bg-cream/70">
         <Sparkles size={15} strokeWidth={2} className="text-brand" />
         <span className="text-[13px] font-medium text-ink">Ask Poily</span>
-        <RoadmapMark />
+        <RoadmapMark kind="next" />
         <span className="ml-auto text-[11px] text-ink-faint">Acme · sample</span>
       </div>
 

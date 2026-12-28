@@ -156,8 +156,8 @@ export const CHANNELS: Channel[] = [
       {
         icon: LineChart,
         title: 'Reporting that ends at MRR',
-        body: 'Opens and clicks, of course — but also the trials started and subscriptions created, so you see the revenue each campaign actually drove. Opens, clicks, leads and source are live today; the trial-and-subscription rollup is the roadmap half.',
-        availability: 'roadmap',
+        body: 'Opens and clicks, of course — but also the trials started and subscriptions created, so you see the revenue each campaign actually drove. Opens, clicks, leads and source are live today; the trial-and-subscription rollup is coming next.',
+        availability: 'next',
       },
     ],
     comparison: {
@@ -168,7 +168,7 @@ export const CHANNELS: Channel[] = [
         { label: 'A/B testing & send-time optimization', them: true, us: 'roadmap' },
         { label: 'Knows each contact’s plan & entitlements', them: false, us: 'roadmap' },
         { label: 'Triggers on real product usage', them: false, us: 'roadmap' },
-        { label: 'Attributes campaigns to MRR, not just clicks', them: false, us: 'roadmap' },
+        { label: 'Attributes campaigns to MRR, not just clicks', them: false, us: 'next' },
         { label: 'One customer record across every channel', them: false, us: true },
       ],
     },
@@ -254,7 +254,7 @@ export const CHANNELS: Channel[] = [
         icon: LineChart,
         title: 'Tracked, not just viewed',
         body: 'Every visit is a touch on the unified timeline, attributable to the trial and subscription it eventually influenced.',
-        availability: 'roadmap',
+        availability: 'next',
       },
     ],
     comparison: {
@@ -266,7 +266,7 @@ export const CHANNELS: Channel[] = [
         { label: 'Responsive, on-brand templates', them: true, us: true },
         { label: 'Pricing tables that read your real plans', them: false, us: true },
         { label: 'Form fills become customers, not rows', them: false, us: true },
-        { label: 'Page views attributed to revenue', them: false, us: 'roadmap' },
+        { label: 'Page views attributed to revenue', them: false, us: 'next' },
         { label: 'One customer record across every channel', them: false, us: true },
       ],
     },
@@ -277,7 +277,7 @@ export const CHANNELS: Channel[] = [
       },
       {
         q: 'How is this different from Webflow or Unbounce?',
-        a: 'They build beautiful pages — but they don’t know your plans, your customers, or your revenue. A Poily pricing table reads your real plans, a form fill becomes a customer, and A/B results are counted per variant. Attributing a page view to the subscription it influenced is on the roadmap.',
+        a: 'They build beautiful pages — but they don’t know your plans, your customers, or your revenue. A Poily pricing table reads your real plans, a form fill becomes a customer, and A/B results are counted per variant. Attributing a page view to the subscription it influenced is coming next.',
       },
       {
         q: 'Can it generate pages with AI?',
@@ -458,7 +458,7 @@ export const CHANNELS: Channel[] = [
         { label: 'Drafts & approvals', them: true, us: true },
         { label: 'Per-post analytics', them: true, us: true },
         { label: 'Leads land on one customer record', them: false, us: true },
-        { label: 'Attributed to pipeline & MRR', them: false, us: true },
+        { label: 'Attributed to pipeline & MRR', them: false, us: 'next' },
         { label: 'Audiences shared with ads & email', them: false, us: 'roadmap' },
         { label: 'One customer record across every channel', them: false, us: true },
       ],

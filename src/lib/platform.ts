@@ -195,7 +195,7 @@ export const CAPABILITIES: Capability[] = [
     name: 'Marketing-to-revenue attribution',
     group: 'closed-loop',
     icon: Repeat,
-    card: 'Capture every touch from first visit to lead on one customer record. Following it through to subscription and MRR is on the roadmap.',
+    card: 'Capture every touch from first visit to lead on one customer record. Following it through to subscription and MRR is coming next.',
     points: [
       'Source, campaign and referrer captured automatically',
       'First and latest touch on every customer',
@@ -205,11 +205,11 @@ export const CAPABILITIES: Capability[] = [
     detail: {
       seoTitle: 'Marketing-to-Revenue Attribution for SaaS — Poily',
       seoDescription:
-        'Capture source, campaign, referrer and first and latest touch on every customer automatically — with lead-funnel and campaign reports, and revenue attribution on the roadmap.',
+        'Capture source, campaign, referrer and first and latest touch on every customer automatically — with lead-funnel and campaign reports, and revenue attribution coming next.',
       h1: 'Know where every customer really came from.',
       keyword: 'came from',
       intro:
-        'Every touch — email, page, form, post — lands on one customer record, with first and latest touch kept side by side. Following it on through trial and subscription to MRR is the roadmap half.',
+        'Every touch — email, page, form, post — lands on one customer record, with first and latest touch kept side by side. Following it on through trial and subscription to MRR is coming next.',
       standalone:
         'Source capture without the busywork. Poily records all five UTM parameters, the referrer, the placement and the post a visitor came from, then keeps first and latest touch on every contact. Reports show where leads come from, how they move through the funnel and which campaigns perform.',
       bullets: [
@@ -234,19 +234,19 @@ export const CAPABILITIES: Capability[] = [
         {
           icon: Filter,
           title: 'Funnel to subscription',
-          body: 'Visit to lead to signup to trial to paid — one funnel, per product line, with drop-off at every step. The funnel runs today as far as the lead and the email click; carrying it through trial to paid is the roadmap.',
-          availability: 'roadmap',
+          body: 'Visit to lead to signup to trial to paid — one funnel, per product line, with drop-off at every step. The funnel runs today as far as the lead and the email click; carrying it through trial to paid is coming next.',
+          availability: 'next',
         },
         {
           icon: Megaphone,
           title: 'Campaign performance',
-          body: 'Compare campaigns and channels on the leads, signups and subscriptions they produced — not on opens and clicks.',
+          body: 'Compare campaigns and channels on the leads and signups they produced — not on opens and clicks. Subscriptions per campaign are coming next.',
         },
         {
           icon: DollarSign,
           title: 'Revenue by source',
-          body: 'Because the subscription sits on a Poily plan, every source and campaign rolls up to the MRR it created. Not built yet, but closer than it sounds: Poily already holds the plan each account is on and what that plan costs, so committed MRR is a reporting view away. Collected revenue — after discounts, proration, tax and failed charges — reads from your billing provider, which stays yours.',
-          availability: 'roadmap',
+          body: 'Because the subscription sits on a Poily plan, every source and campaign rolls up to the MRR it created. Being built now, and closer than it sounds: Poily already holds the plan each account is on and what that plan costs, so committed MRR is a reporting view away. Collected revenue — after discounts, proration, tax and failed charges — reads from your billing provider, which stays yours.',
+          availability: 'next',
         },
         {
           icon: Users,
@@ -261,8 +261,8 @@ export const CAPABILITIES: Capability[] = [
           { label: 'UTM and referrer capture', them: true, us: true },
           { label: 'Traffic and campaign reports', them: true, us: true },
           { label: 'First and latest touch on the customer record', them: false, us: true },
-          { label: 'Funnel through trial to subscription', them: false, us: 'roadmap' },
-          { label: 'Revenue by source, on your real plans', them: false, us: 'roadmap' },
+          { label: 'Funnel through trial to subscription', them: false, us: 'next' },
+          { label: 'Revenue by source, on your real plans', them: false, us: 'next' },
           { label: 'Segments you can market to directly', them: false, us: 'roadmap' },
         ],
       },
@@ -277,7 +277,7 @@ export const CAPABILITIES: Capability[] = [
         },
         {
           q: 'How does Poily know the revenue?',
-          a: 'Not yet. Poily already holds each account’s plan and its price, so committed revenue by source is a reporting view away — no CSV joins between your CRM and billing. It is on the roadmap.',
+          a: 'Not yet. Poily already holds each account’s plan and its price, so committed revenue by source is a reporting view away — no CSV joins between your CRM and billing. It is coming next.',
         },
         {
           q: 'Does it replace Google Analytics?',
