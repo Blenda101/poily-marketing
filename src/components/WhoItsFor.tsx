@@ -63,7 +63,7 @@ const MODES: { icon: LucideIcon; title: string; body: string }[] = [
   {
     icon: Bot,
     title: 'APIs & MCP',
-    body: 'A hosted MCP server and REST API, with docs written for models — so agents and developers get the same power the dashboard has.',
+    body: 'A REST API with docs written for models, so agents and developers can wire Poily in. A hosted MCP server is on the roadmap.',
   },
 ]
 
@@ -87,7 +87,7 @@ const POWER: { icon: LucideIcon; title: string; body: string }[] = [
   {
     icon: Gauge,
     title: 'Usage-metered paywalls',
-    body: 'Meter usage, show “3 of 5 used”, and turn the limit into an upgrade or overage.',
+    body: 'Limits and overage policy are defined per plan today; the in-app “3 of 5 used” paywall is on the roadmap.',
   },
   {
     icon: Activity,
@@ -102,7 +102,7 @@ const POWER: { icon: LucideIcon; title: string; body: string }[] = [
   {
     icon: Mail,
     title: 'Email & messaging',
-    body: 'Sending domain, deliverability, in-app and push — set up once, used by every campaign.',
+    body: 'Sending domain, authentication and suppression — set up once, used by every campaign. In-app and push are on the roadmap.',
   },
   {
     icon: Link2,

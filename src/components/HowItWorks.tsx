@@ -1,4 +1,5 @@
 import { MousePointerClick, MessageSquare, Rocket, Lock, Repeat } from 'lucide-react'
+import { RoadmapMark } from '@/components/RoadmapBadge'
 
 /**
  * "How it works" — Narrative A from the discovery playbook (§8): the PLG self-serve
@@ -9,31 +10,34 @@ const steps = [
     n: '01',
     icon: MousePointerClick,
     title: 'Capture',
-    body: 'An ad, email, or affiliate link lands on an on-brand page on your own domain.',
+    body: 'An email or social post lands them on an on-brand page on your own domain.',
   },
   {
     n: '02',
     icon: MessageSquare,
     title: 'Convert',
-    body: 'A conversational form starts a trial. The visitor becomes one known customer record.',
+    body: 'A conversational form captures them, and the visitor becomes one known customer record.',
   },
   {
     n: '03',
     icon: Rocket,
     title: 'Activate',
     body: 'In-app onboarding drives them to value while product usage is tracked.',
+    roadmap: true,
   },
   {
     n: '04',
     icon: Lock,
     title: 'Upgrade',
     body: 'They hit a feature gate; an in-app paywall — priced to their plan — converts in one click, and entitlements update instantly.',
+    roadmap: true,
   },
   {
     n: '05',
     icon: Repeat,
     title: 'Attribute',
     body: 'The first touch is credited with real MRR — and the loop feeds your next campaign.',
+    roadmap: true,
   },
 ]
 
@@ -74,7 +78,10 @@ export default function HowItWorks() {
                   {s.n}
                 </span>
               </div>
-              <h3 className="mt-5 font-display text-[18px] font-bold text-ink">{s.title}</h3>
+              <h3 className="mt-5 flex flex-wrap items-center gap-2 font-display text-[18px] font-bold text-ink">
+                {s.title}
+                {'roadmap' in s && s.roadmap && <RoadmapMark />}
+              </h3>
               <p className="mt-1.5 text-[14px] leading-relaxed text-ink-mid max-w-[15rem]">{s.body}</p>
             </li>
           ))}

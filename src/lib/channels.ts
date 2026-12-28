@@ -629,11 +629,11 @@ export const CHANNELS: Channel[] = [
     comparison: {
       theirLabel: 'ad manager',
       rows: [
-        { label: 'Campaign management across networks', them: true, us: true },
-        { label: 'Audience building', them: true, us: true },
-        { label: 'Creative variants', them: true, us: true },
-        { label: 'Audiences built from plan data', them: false, us: true },
-        { label: 'Automatic sync (no CSV)', them: false, us: true },
+        { label: 'Campaign management across networks', them: true, us: 'roadmap' },
+        { label: 'Audience building', them: true, us: 'roadmap' },
+        { label: 'Creative variants', them: true, us: 'roadmap' },
+        { label: 'Audiences built from plan data', them: false, us: 'roadmap' },
+        { label: 'Automatic sync (no CSV)', them: false, us: 'roadmap' },
         { label: 'One customer record across every channel', them: false, us: true },
       ],
     },
@@ -661,6 +661,7 @@ export const CHANNELS: Channel[] = [
     name: 'Affiliate & influencer',
     family: 'acquisition',
     icon: Handshake,
+    availability: 'roadmap',
     card: 'Recruit partners and creators; pay on subscriptions they drive.',
     seoTitle: 'SaaS Affiliate & Influencer Program Software — Poily',
     seoDescription:
@@ -715,31 +716,31 @@ export const CHANNELS: Channel[] = [
     comparison: {
       theirLabel: 'affiliate tool',
       rows: [
-        { label: 'Partner onboarding & portals', them: true, us: true },
-        { label: 'Trackable links & codes', them: true, us: true },
-        { label: 'Payouts', them: true, us: true },
-        { label: 'Commission on real subscriptions', them: false, us: true },
-        { label: 'Verified against the subscription itself', them: false, us: true },
-        { label: 'Attributed to MRR', them: false, us: true },
+        { label: 'Partner onboarding & portals', them: true, us: 'roadmap' },
+        { label: 'Trackable links & codes', them: true, us: 'roadmap' },
+        { label: 'Payouts', them: true, us: 'roadmap' },
+        { label: 'Commission on real subscriptions', them: false, us: 'roadmap' },
+        { label: 'Verified against the subscription itself', them: false, us: 'roadmap' },
+        { label: 'Attributed to MRR', them: false, us: 'roadmap' },
         { label: 'One customer record across every channel', them: false, us: true },
       ],
     },
     faq: [
       {
         q: 'Affiliate and influencer both?',
-        a: 'Yes — run affiliate programs and influencer/creator campaigns from the same place, both paid on real revenue.',
+        a: 'Not yet — both are designed to run from one place, paid on real revenue. The closest piece available today is per-recipient share links in email campaigns, which credit whoever forwarded a link.',
       },
       {
         q: 'How is this different from PartnerStack or Rewardful?',
-        a: 'They pay on clicks or conversions a third-party tool tracks. Poily computes commission on the actual subscription it already owns — so payouts are trustworthy and tied to MRR.',
+        a: 'They pay on clicks or conversions a third-party tool tracks. Poily is designed to compute commission on the subscription itself, which it already knows — so payouts are trustworthy and tied to MRR. It is not built yet.',
       },
       {
         q: 'How is commission calculated?',
-        a: 'On the real subscription — flat, percentage, or recurring — because Poily owns the subscription end of the journey.',
+        a: 'The design is commission on the real subscription — flat, percentage, or recurring — because Poily owns the subscription end of the journey. Not available yet.',
       },
       {
         q: 'How do you prevent fraud?',
-        a: 'Suspicious referrals are flagged before payout, and commission is verified against the subscription itself.',
+        a: 'Planned: suspicious referrals flagged before payout, and commission verified against the subscription itself. Not built yet.',
       },
     ],
   },
@@ -748,6 +749,7 @@ export const CHANNELS: Channel[] = [
     name: 'Onboarding',
     family: 'activation',
     icon: Rocket,
+    availability: 'roadmap',
     card: 'Welcome flows and checklists that drive users to their first “aha”.',
     seoTitle: 'SaaS User Onboarding & Activation — Poily',
     seoDescription:
@@ -802,35 +804,35 @@ export const CHANNELS: Channel[] = [
     comparison: {
       theirLabel: 'onboarding tool',
       rows: [
-        { label: 'Welcome flows, checklists, guided tours', them: true, us: true },
-        { label: 'In-product tooltips & hotspots', them: true, us: true },
-        { label: 'Targeting by product behavior', them: true, us: true },
-        { label: 'Knows the user’s plan & entitlements', them: false, us: true },
-        { label: 'Fires a real upgrade in-flow', them: false, us: true },
-        { label: 'Activation attributed to MRR', them: false, us: true },
+        { label: 'Welcome flows, checklists, guided tours', them: true, us: 'roadmap' },
+        { label: 'In-product tooltips & hotspots', them: true, us: 'roadmap' },
+        { label: 'Targeting by product behavior', them: true, us: 'roadmap' },
+        { label: 'Knows the user’s plan & entitlements', them: false, us: 'roadmap' },
+        { label: 'Fires a real upgrade in-flow', them: false, us: 'roadmap' },
+        { label: 'Activation attributed to MRR', them: false, us: 'roadmap' },
         { label: 'One customer record across every channel', them: false, us: true },
       ],
     },
     faq: [
       {
         q: 'Is this no-code?',
-        a: 'Yes — build welcome surveys, checklists, and guided setup without engineering, and ship changes without a deploy.',
+        a: 'Not yet. Today you can build the welcome survey with Poily forms, no code; checklists and guided setup are on the roadmap.',
       },
       {
         q: 'How is this different from Appcues or Pendo?',
-        a: 'Those run onboarding as a side tool that doesn’t know your plans or billing. Poily’s onboarding is plan-aware: it knows the gate a user hits, can fire a real upgrade in-flow, and credits the MRR — all on the same customer record as your email, ads, and billing.',
+        a: 'Those run onboarding as a side tool that doesn’t know your plans or billing. Poily’s onboarding is designed to be plan-aware: to know the gate a user hits, fire a real upgrade in-flow, and credit the MRR — on the same customer record as your email and billing. It is not built yet.',
       },
       {
         q: 'Can onboarding drive upgrades?',
-        a: 'That’s the point. When a user hits a gate during setup, onboarding can route them straight into a self-serve upgrade — priced to their plan — instead of leaving the moment on the table.',
+        a: 'That is the design: when a user hits a gate during setup, onboarding routes them straight into a self-serve upgrade, priced to their plan. Not available yet.',
       },
       {
         q: 'What is it built from?',
-        a: 'A composition over your forms (welcome survey), automation (lifecycle), in-app messaging, and entitlements — one orchestration, not four disconnected tools.',
+        a: 'It is designed as a composition over your forms (welcome survey) and automation (lifecycle) — both available today — plus in-app messaging, which is on the roadmap, and your plan entitlements.',
       },
       {
         q: 'Can I measure activation?',
-        a: 'Yes — activation is a tracked step in the same funnel as acquisition, so you can connect a checklist completion to the trial and subscription it led to.',
+        a: 'Not yet. Activation as a tracked step in the same funnel as acquisition — connecting a checklist completion to the trial and subscription it led to — is on the roadmap.',
       },
     ],
   },
@@ -839,6 +841,7 @@ export const CHANNELS: Channel[] = [
     name: 'Messaging',
     family: 'activation',
     icon: MessageSquare,
+    availability: 'roadmap',
     card: 'One channel, three flavors — in-app, push, and SMS.',
     seoTitle: 'In-App, Push & SMS Messaging for SaaS — Poily',
     seoDescription:
@@ -902,36 +905,36 @@ export const CHANNELS: Channel[] = [
     comparison: {
       theirLabel: 'stitched stack',
       rows: [
-        { label: 'In-app messages (modals, banners, tooltips, inbox)', them: true, us: true },
-        { label: 'Web & mobile push', them: true, us: true },
-        { label: 'SMS', them: true, us: true },
-        { label: 'One channel instead of three tools', them: false, us: true },
-        { label: 'Escalates across surfaces in one journey', them: false, us: true },
-        { label: 'Knows each user’s plan & entitlements', them: false, us: true },
-        { label: 'Conversions & recovery attributed to MRR', them: false, us: true },
+        { label: 'In-app messages (modals, banners, tooltips, inbox)', them: true, us: 'roadmap' },
+        { label: 'Web & mobile push', them: true, us: 'roadmap' },
+        { label: 'SMS', them: true, us: 'roadmap' },
+        { label: 'One channel instead of three tools', them: false, us: 'roadmap' },
+        { label: 'Escalates across surfaces in one journey', them: false, us: 'roadmap' },
+        { label: 'Knows each user’s plan & entitlements', them: false, us: 'roadmap' },
+        { label: 'Conversions & recovery attributed to MRR', them: false, us: 'roadmap' },
         { label: 'One customer record across every channel', them: false, us: true },
       ],
     },
     faq: [
       {
         q: 'What are the three flavors?',
-        a: 'In-app messages (modals, banners, tooltips, and an inbox), push notifications (web and mobile), and SMS. One channel, three ways to reach a user — in the product, on their device, or on any phone.',
+        a: 'As designed: in-app messages (modals, banners, tooltips, and an inbox), push notifications (web and mobile), and SMS — three ways to reach a user from one channel. None of the three is available yet.',
       },
       {
         q: 'What is “progressive reach”?',
-        a: 'A single journey escalates by context: an in-app message while they’re in the product, a push once they’ve left, and an SMS for what truly moves money — like a failed-payment recovery. Email runs alongside as the async baseline.',
+        a: 'The design: a single journey escalates by context: an in-app message while they’re in the product, a push once they’ve left, and an SMS for what truly moves money — like a failed-payment recovery. Email runs alongside as the async baseline.',
       },
       {
         q: 'How is this different from Intercom, OneSignal, or Twilio?',
-        a: 'Those are three separate tools that don’t know your plans, billing, or each other. Poily is one messaging channel that fires from the same entitlements and event stream, escalates across surfaces in one journey, and attributes every conversion or recovery to MRR.',
+        a: 'Those are three separate tools that don’t know your plans, billing, or each other. Poily’s messaging is designed as one channel that fires from the same entitlements and event stream, escalates across surfaces in one journey, and attributes every conversion or recovery to MRR. It is not built yet.',
       },
       {
         q: 'Can I show a paywall when someone hits a limit?',
-        a: 'Yes — that’s the in-app headline use case. The moment a user hits a gate, a contextual paywall fires, priced to their plan, with a one-click upgrade.',
+        a: 'Not yet. It is the planned headline use case: the moment a user hits a gate, a contextual paywall fires, priced to their plan, with a one-click upgrade.',
       },
       {
         q: 'Do all three flavors come on every plan?',
-        a: 'In-app is the core; push and SMS are enabled per plan and per tenant, with SMS a premium opt-in (bring your own number). You turn on the surfaces that fit your product.',
+        a: 'When it ships, in-app is planned as the core; push and SMS enabled per plan and per tenant, with SMS a premium opt-in (bring your own number). You turn on the surfaces that fit your product.',
       },
     ],
   },
