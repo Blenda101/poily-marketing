@@ -406,7 +406,7 @@ export const CAPABILITIES: Capability[] = [
         {
           icon: RefreshCw,
           title: 'Acceptance into provisioning',
-          body: 'For products synced through Poily’s connector, acceptance kicks off provisioning. Other stacks provision by hand — Poily won’t switch on access it can’t verify. Automatic provisioning on every stack is on the roadmap.',
+          body: 'For products connected to Poily’s entitlement sync, acceptance kicks off provisioning. Other stacks provision by hand — Poily won’t switch on access it can’t verify. Automatic provisioning on every stack is on the roadmap.',
         },
       ],
       comparison: {
@@ -414,9 +414,10 @@ export const CAPABILITIES: Capability[] = [
         rows: [
           { label: 'Custom pricing and quotes', them: true, us: true },
           { label: 'A shareable quote link', them: true, us: true },
-          { label: 'Built from your real plan registry', them: false, us: true },
-          { label: 'Always-current link — no re-sent PDFs', them: false, us: true },
-          { label: 'Chat and resources beside the quote', them: false, us: true },
+          { label: 'Quotes built from the same feature registry your app enforces', them: false, us: true },
+          { label: 'Always-current link — no re-sent PDFs', them: true, us: true },
+          { label: 'Chat and resources beside the quote', them: true, us: true },
+          { label: 'Acceptance applies the plan as an entitlement grant', them: false, us: true },
           { label: 'Custom deals never leak to your pricing page', them: false, us: true },
         ],
       },
@@ -431,7 +432,7 @@ export const CAPABILITIES: Capability[] = [
         },
         {
           q: 'What happens when the customer accepts?',
-          a: 'For products synced through Poily’s connector, acceptance kicks off provisioning. For other stacks, acceptance is recorded and you provision the plan yourself — Poily won’t switch on access it can’t verify. Automatic provisioning on every stack is on the roadmap.',
+          a: 'For products connected to Poily’s entitlement sync, acceptance kicks off provisioning. For other stacks, acceptance is recorded and you provision the plan yourself — Poily won’t switch on access it can’t verify. Automatic provisioning on every stack is on the roadmap.',
         },
         {
           q: 'Can the customer negotiate in the deal room?',
