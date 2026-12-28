@@ -242,12 +242,16 @@ function PlanCard({
       </div>
       {/* §2.6 — trial length is data */}
       <p className="mt-2 min-h-[20px] text-[13px] text-ink-soft">
-        {plan.trialDays > 0 && (
-          <>
-            <span className="font-semibold text-brand">{plan.trialDays}-day free trial</span>
-            {' · card required, cancel any time'}
-          </>
-        )}
+        {plan.trialDays > 0 &&
+          (signupOpen ? (
+            <>
+              <span className="font-semibold text-brand">{plan.trialDays}-day free trial</span>
+              {' · card required, cancel any time'}
+            </>
+          ) : (
+            // Pre-launch: the trial length is real registry data, but no trial can start yet.
+            <>{plan.trialDays}-day free trial when signups open</>
+          ))}
       </p>
 
       {price ? (

@@ -194,32 +194,31 @@ export const CAPABILITIES: Capability[] = [
     name: 'Marketing-to-revenue attribution',
     group: 'closed-loop',
     icon: Repeat,
-    card: 'Follow every touch from first visit to trial to subscription — and know what actually drives MRR.',
+    card: 'Capture every touch from first visit to lead on one customer record. Following it through to subscription and MRR is on the roadmap.',
     points: [
       'Source, campaign and referrer captured automatically',
       'First and latest touch on every customer',
-      'Funnels that end at subscriptions, not form fills',
+      'Lead funnel and campaign-performance reports',
     ],
     related: ['analytics', 'crm-segmentation', 'plans-entitlements'],
     detail: {
       seoTitle: 'Marketing-to-Revenue Attribution for SaaS — Poily',
       seoDescription:
-        'Connect every ad click, email, page and form to the trial and subscription it created. Poily captures source and campaign automatically and follows the funnel all the way to MRR.',
-      h1: 'Know which marketing turns into revenue.',
-      keyword: 'revenue',
+        'Capture source, campaign, referrer and first and latest touch on every customer automatically — with lead-funnel and campaign reports, and revenue attribution on the roadmap.',
+      h1: 'Know where every customer really came from.',
+      keyword: 'came from',
       intro:
-        'Every touch — ad click, email, page view, form, post — lands on one customer record and is followed from first visit to trial to subscription. Attribution that ends at MRR, not at the lead.',
+        'Every touch — email, page, form, post — lands on one customer record, with first and latest touch kept side by side. Following it on through trial and subscription to MRR is the roadmap half.',
       standalone:
         'Source capture without the busywork. Poily records all five UTM parameters, the referrer, the placement and the post a visitor came from, then keeps first and latest touch on every contact. Reports show where leads come from, how they move through the funnel and which campaigns perform.',
       bullets: [
         'All five UTM parameters, referrer and landing placement — captured automatically.',
         'First touch and latest touch kept on every customer.',
         'Source, funnel and campaign-performance reports out of the box.',
-        'Segments built straight from attribution — by source, campaign or recency.',
       ],
       replaces: 'UTM spreadsheets · stitched GA + CRM + billing exports · attribution add-ons',
       unified:
-        'The difference: Poily owns your plans, so the conversion it measures is the subscription itself — on a known plan, at a known price. Marketing tools stop at the lead; analytics tools stop at the session. Poily follows the money.',
+        'The difference: attribution lives on the same customer record as your plans. Today it follows people from first touch to lead. Because Poily also holds each account’s plan and price, the next step is measuring the subscription itself — where marketing tools stop at the lead and analytics tools stop at the session.',
       featureSections: [
         {
           icon: Link2,
@@ -277,7 +276,7 @@ export const CAPABILITIES: Capability[] = [
         },
         {
           q: 'How does Poily know the revenue?',
-          a: 'Poily owns your plans and runs on Stripe, so a subscription is a known plan at a known price — no CSV joins between your CRM and billing.',
+          a: 'Not yet. Poily already holds each account’s plan and its price, so committed revenue by source is a reporting view away — no CSV joins between your CRM and billing. It is on the roadmap.',
         },
         {
           q: 'Does it replace Google Analytics?',
@@ -395,7 +394,7 @@ export const CAPABILITIES: Capability[] = [
     card: 'One source of truth across every product and every channel.',
     points: [
       'Lead, funnel and campaign dashboards',
-      'Per-line and portfolio-wide views',
+      'Per-line and portfolio-wide lead and campaign views',
       'AI usage and spend, tracked to the credit',
     ],
     related: ['attribution', 'pricing-experiments'],

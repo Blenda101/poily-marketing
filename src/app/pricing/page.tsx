@@ -16,7 +16,7 @@ import { getPlatformPlans, POILY_API_URL } from '@/lib/poily'
 
 const title = 'Pricing — Poily'
 const description =
-  'Simple plans for SaaS teams: marketing, plans, billing and attribution on one platform. Pick the GTM line or the full SaaS Suite and start with a free trial.'
+  'Simple plans for SaaS teams: marketing, plans, billing and attribution on one platform. Pick the GTM line or the full SaaS Suite and join the early-access waitlist.'
 
 export const metadata: Metadata = {
   title,
@@ -36,7 +36,7 @@ export const revalidate = 300
 const FAQ: { q: string; a: string; link?: { href: string; label: string } }[] = [
   {
     q: 'How does the free trial work?',
-    a: 'Each plan shows its trial length on its card. A card is required to start, and you can cancel any time before the trial ends.',
+    a: 'When signups open, each plan starts with the trial length shown on its card. A card is required to start, and you can cancel any time before the trial ends. Until then, picking a plan joins the waitlist.',
   },
   {
     q: 'What’s the difference between GTM and SaaS Suite?',

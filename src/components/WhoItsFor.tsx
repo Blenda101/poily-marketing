@@ -57,8 +57,8 @@ const MODES: { icon: LucideIcon; title: string; body: string }[] = [
   },
   {
     icon: TerminalSquare,
-    title: 'Prompts tuned for your agent',
-    body: 'Copy a ready-made prompt for each feature — tuned for Lovable, Bolt, Cursor, Claude Code or Codex — and your agent wires it in.',
+    title: 'Prompts for your agent',
+    body: 'Ready-made prompts for connecting your catalog, features and knowledge — paste into whichever agent you use, and it wires them in.',
   },
   {
     icon: Bot,
