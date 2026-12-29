@@ -252,7 +252,7 @@ export const CAPABILITIES: Capability[] = [
         {
           icon: Users,
           title: 'Act on it',
-          body: 'Turn a source or campaign into a live segment — everyone whose first or latest touch came from it — and mail it from a campaign. Targeting segments from other channels is on the roadmap.',
+          body: 'Turn a source into a live segment — everyone whose first or latest touch came from it — and mail it from a campaign. Segments by campaign fill in as campaign-tagged traffic arrives. Targeting segments from other channels is on the roadmap.',
         },
       ],
       comparison: {
