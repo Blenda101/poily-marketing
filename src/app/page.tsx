@@ -205,7 +205,7 @@ export default function HomePage() {
                 className="reveal reveal-d3"
                 icon={Users}
                 title="CRM, leads & segmentation"
-                body="Contacts, accounts and pipeline, with first- and latest-touch history on one record."
+                body="Contacts, accounts and pipeline, with first- and latest-touch history on one record — and live segments by stage, plan and source."
               />
               <SmallCapability
                 className="reveal reveal-d4"
