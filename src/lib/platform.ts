@@ -163,7 +163,8 @@ export const CAPABILITIES: Capability[] = [
           { label: 'Tiers that inherit features', them: false, us: true },
           { label: 'Pricing page rendered live from your plans', them: false, us: true },
           { label: 'Plans across a multi-product portfolio', them: false, us: true },
-          { label: 'Marketing segmented and attributed by plan', them: false, us: 'roadmap' },
+          { label: 'Marketing segmented by plan', them: false, us: true },
+          { label: 'Revenue attributed by plan', them: false, us: 'next' },
         ],
       },
       faq: [
@@ -251,8 +252,7 @@ export const CAPABILITIES: Capability[] = [
         {
           icon: Users,
           title: 'Act on it',
-          body: 'Turn any slice — a source, a campaign, a cohort — into a segment and target it from any channel in one click.',
-          availability: 'roadmap',
+          body: 'Turn a source into a live segment — everyone whose first or latest touch came from it — and mail it from a campaign. Segments by campaign fill in as campaign-tagged traffic arrives. Targeting segments from other channels is on the roadmap.',
         },
       ],
       comparison: {
@@ -263,7 +263,7 @@ export const CAPABILITIES: Capability[] = [
           { label: 'First and latest touch on the customer record', them: false, us: true },
           { label: 'Funnel through trial to subscription', them: false, us: 'next' },
           { label: 'Revenue by source, on your real plans', them: false, us: 'next' },
-          { label: 'Segments you can market to directly', them: false, us: 'roadmap' },
+          { label: 'Segments you can market to directly', them: false, us: true },
         ],
       },
       faq: [

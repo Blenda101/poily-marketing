@@ -123,7 +123,7 @@ export const CHANNELS: Channel[] = [
     ],
     replaces: 'Mailchimp · Customer.io · Klaviyo · Braze',
     unified:
-      'The difference: email lives on the same customer record as your forms, pages and plans. Today that means every campaign shows the leads it produced, not just the clicks. Where it is going: triggers and segments that read each customer’s plan, entitlements and product usage — “Pro trials who hit the API limit yesterday,” not just “opened last week” — and the MRR each campaign drove.',
+      'The difference: email lives on the same customer record as your forms, pages and plans. Today that means every campaign shows the leads it produced, not just the clicks, and segments read each customer’s plan, lifecycle stage and product usage — “Pro trials who hit the API limit,” not just “opened last week.” Where it is going: triggers on that usage the moment it happens, and the MRR each campaign drove.',
     related: ['onboarding', 'messaging', 'forms'],
     featureSections: [
       {
@@ -139,8 +139,7 @@ export const CHANNELS: Channel[] = [
       {
         icon: Filter,
         title: 'Plan-aware segmentation',
-        body: 'Segment by behavior and lifecycle stage — and by plan, entitlement, and product usage. Live queries that update themselves, not static lists you export.',
-        availability: 'roadmap',
+        body: 'Segment people by lifecycle stage, plan and subscription status, where they first and last came from, and the product usage your app sends. Live audiences that recompute at every send, not static lists you export. Segments on entitlements are on the roadmap.',
       },
       {
         icon: Send,
@@ -166,7 +165,8 @@ export const CHANNELS: Channel[] = [
         { label: 'Campaigns & lifecycle sequences', them: true, us: true },
         { label: 'Deliverability & sending infrastructure', them: true, us: true },
         { label: 'A/B testing & send-time optimization', them: true, us: 'roadmap' },
-        { label: 'Knows each contact’s plan & entitlements', them: false, us: 'roadmap' },
+        { label: 'Segments by each contact’s plan, stage and usage', them: false, us: true },
+        { label: 'Knows each contact’s entitlements', them: false, us: 'roadmap' },
         { label: 'Triggers on real product usage', them: false, us: 'roadmap' },
         { label: 'Attributes campaigns to MRR, not just clicks', them: false, us: 'next' },
         { label: 'One customer record across every channel', them: false, us: true },
