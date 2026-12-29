@@ -56,22 +56,23 @@ function AskCard() {
       <div className="p-5 space-y-4">
         {/* the question */}
         <div className="text-[14px] text-ink bg-brand-tint/60 border border-line-violet rounded-xl px-4 py-2.5">
-          Which campaigns drove the most Pro upgrades this month?
+          Which accounts are closest to their AI credit limit?
         </div>
 
         {/* the grounded answer */}
         <div className="text-[14px] leading-relaxed text-ink-mid">
           <p>
-            Affiliate links drove <span className="font-semibold text-ink">38%</span> of Pro
-            upgrades — <span className="tabular font-semibold text-ink">$1,240</span> in new MRR.
-            Email lifecycle is second at <span className="font-semibold text-ink">24%</span>.
+            <span className="font-semibold text-ink">Northwind</span> has used{' '}
+            <span className="tabular font-semibold text-ink">92%</span> of this month’s credits,
+            on the Starter plan. Three more Starter accounts are past{' '}
+            <span className="font-semibold text-ink">80%</span>.
           </p>
           <div className="mt-3 flex items-end gap-2 h-12" aria-hidden="true">
             {[
-              { label: 'Affiliate', h: 100 },
-              { label: 'Email', h: 64 },
-              { label: 'Ads', h: 44 },
-              { label: 'Content', h: 28 },
+              { label: 'Northwind', h: 92 },
+              { label: 'Globex', h: 86 },
+              { label: 'Initech', h: 83 },
+              { label: 'Umbrella', h: 81 },
             ].map((b) => (
               <div key={b.label} className="flex-1 flex flex-col items-center gap-1.5">
                 <div className="w-full rounded-t-sm bg-brand/70" style={{ height: `${b.h}%` }} />
@@ -83,7 +84,7 @@ function AskCard() {
 
         {/* grounded follow-ups */}
         <div className="flex flex-wrap gap-2 pt-1">
-          {['Draft an expansion sequence', 'Why did MRR dip last week?', 'Suggest a price test'].map(
+          {['Draft an upgrade email', 'Compare to last month', 'Show usage by plan'].map(
             (chip) => (
               <span
                 key={chip}
